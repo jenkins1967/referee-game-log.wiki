@@ -5,3 +5,4 @@ The to-do list of this project will constantly be changing as I decide to add fe
 * Add weather lookup for the time and place of games already played
 * Test login with a Facebook account
 * Test login with a Twitter account
+* Implement caching on the reference data service so I can avoid using all my free Firebase data
