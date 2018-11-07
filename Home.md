@@ -7,3 +7,5 @@ This application is used by me to experiment with various technologies. As of th
 * Typescript
 * Firebase (authentication and real time database)
 * Bootstrap
+
+Want some insight into where I'm going with this? Check out the to-do list!
